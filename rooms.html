@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rooms</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="foto/logo.webp">
+
+</head>
+
+<body>
+
+    <header>
+        <a href="index.html">
+            <img src="https://hotelbooking.stepprojects.ge/images/logo-retina.png" alt="ლოგო">
+        </a>
+
+        <nav class="navbar">
+            <ul class="header_ul">
+                <li><a href="index.html">home</a></li>
+                <li><a href="rooms.html">Rooms</a></li>
+                <li><a href="hotels.html">Hotels</a></li>
+                <li><a href="BookedRooms.html">Booked Rooms</a></li>
+            </ul>
+
+            <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+                &#9776;
+            </div>
+
+            <div class="close-menu" id="closeMenu" onclick="toggleMenu()">
+                &#10006;
+            </div>
+        </nav>
+    </header>
+
+
+
+
+    <ul class="filter_div">
+        <li class="filter_div-butt" onclick="filterRooms('all')">ALL</li>
+        <li onclick="filterRooms(1)">Single Room</li>
+        <li onclick="filterRooms(2)">Double Room</li>
+        <li onclick="filterRooms(3)">Deluxe Room</li>
+    </ul>
+
+
+
+
+
+
+    <form class="filter">
+        <div>
+            <p>Room Type</p>
+            <select class="divType" id="roomTypeSelect">
+                <option value="" disabled selected>Select a room</option>
+                <option value="single">Single room</option>
+                <option value="double">Double room</option>
+                <option value="deluxe">Deluxe room</option>
+            </select>
+        </div>
+
+
+        <div>
+            <p>Check-in</p>
+            <input type="date" class="divType" id="checkInDate">
+        </div>
+
+        <div>
+            <p>Check-out</p>
+            <input type="date" class="divType" id="checkOutDate">
+        </div>
+
+        <div class="filter_rage">
+            <p>Price Per Night</p>
+            <input type="range" id="priceRange" min="0" max="1000" value="1000">
+            <div class="filter_rage2">
+                <input type="number" id="maxPrice" placeholder="1000" min="0" max="1000" value="1000">
+            </div>
+        </div>
+
+
+        <div class="filter_button">
+            <button onclick="filterRooms(2)" type="button" class="divType" id="applyFilter">APPLY FILTER</button>
+            <button type="button" class="divType" id="resetFilter">RESET</button>
+        </div>
+    </form>
+
+
+
+
+
+    <section class="roomscards">
+
+
+    </section>
+
+
+
+
+
+
+
+
+    <footer>
+        <p> © 2023 IT Academy Step All; Rights Reserved</p>
+    </footer>
+
+
+    <script src="rooms.js"></script>
+
+</body>
+
+</html>
